@@ -1,0 +1,2 @@
+[[![image](https://github.com/simplythebex/salary-compare/assets/165099814/f8273688-59e7-40fd-96c9-a68d5d6f8e0c)
+](https://wepik.com/share/9c46ffce-d241-438f-972a-efabf391e2fc#rs=link)](https://wepik.com/share/9c46ffce-d241-438f-972a-efabf391e2fc#rs=link)
